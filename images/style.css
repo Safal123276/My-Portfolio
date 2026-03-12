@@ -383,7 +383,7 @@ body {
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
     text-align: center;
     transition: all 0.3s;
-    border-top: 4px solid #da90ab;
+    border-top: 4px solid #ad2959;
 }
 
 .stat-card:hover {
